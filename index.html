@@ -22,6 +22,8 @@
         <input type="checkbox" id="subject2" name="asignaturas[]" value="Juridica"> Area Jurídica<br>
         <input type="checkbox" id="subject3" name="asignaturas[]" value="Electivas"> Area de Electivas<br>
     </form>
+    <br>
+
     <script>
 
         const checkboxes = document.querySelectorAll('input[name="asignaturas[]"]');
@@ -38,7 +40,19 @@
             });
         });
     </script>
+    <center>
+        <table width="100%" border="3" cellpadding="10" cellspacing="0">
+            <tr>
+                <td>Columna 1</td>
+                <td>Columna 2</td>
+                <td>Columna 3</td>
+            </tr>
 
+            <tr>
+                <td colspan="3">DATOS </td>
+            </tr>
+        </table>
+    </center>
 </body>
 
 </html>
