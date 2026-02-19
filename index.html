@@ -21,8 +21,24 @@
         <input type="checkbox" id="subject1" name="asignaturas[]" value="Humanidades">Area Humanidades<br>
         <input type="checkbox" id="subject2" name="asignaturas[]" value="Juridica"> Area Jurídica<br>
         <input type="checkbox" id="subject3" name="asignaturas[]" value="Electivas"> Area de Electivas<br>
-        <br><input type="submit"  value="Aceptar"
     </form>
+    <script>
+
+        const checkboxes = document.querySelectorAll('input[name="asignaturas[]"]');
+        const limite = 2;
+
+        checkboxes.forEach(checkbox => {
+            checkbox.addEventListener('change', () => {
+                const marcados = document.querySelectorAll('input[name="asignaturas[]"]:checked');
+
+                if (marcados.length > limite) {
+                    alert("Solo puedes elegir 2 asignaturas");
+                    checkbox.checked = false;
+                }
+            });
+        });
+    </script>
+
 </body>
 
 </html>
