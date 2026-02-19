@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de inscripcion</title>
+</head>
+
+<body>
+    <center>
+        <h1>Bienvenido al formulario de inscripción </h1>
+        <p>Fecha de hoy:
+            <script>
+                document.write(new Date().toLocaleDateString());
+            </script>
+    </center>
+    <p>Marque las asignaturas a las cuales va a inscribirse: </p>
+
+    <form action="procesar_inscripcion.php" method="post">
+        <input type="checkbox" id="subject1" name="asignaturas[]" value="Humanidades">Area Humanidades<br>
+        <input type="checkbox" id="subject2" name="asignaturas[]" value="Juridica"> Area Jurídica<br>
+        <input type="checkbox" id="subject3" name="asignaturas[]" value="Electivas"> Area de Electivas<br>
+        <br><input type="submit"  value="Aceptar"
+    </form>
+</body>
+
+</html>
